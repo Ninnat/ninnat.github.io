@@ -120,21 +120,21 @@ Extra notes on spherical tensor operators[notes](https://www.dropbox.com/scl/fi/
 <div class="talk-card">
 <a href="https://www.youtube.com/watch?v=PCuagjxj4qI">
 <img src="https://img.youtube.com/vi/PCuagjxj4qI/hqdefault.jpg" alt="">
-<p><strong>When Quantum Mechanics Meets Secrecy</strong><br>IF Public Talk &middot; Apr 2026</p>
+<p><strong>When Quantum Mechanics Meets Secrecy</strong><br>Public Talk &middot; Apr 2026</p>
 </a>
 </div>
 
 <div class="talk-card">
 <a href="https://www.youtube.com/watch?v=8RnF_Ffl-EY">
 <img src="https://img.youtube.com/vi/8RnF_Ffl-EY/hqdefault.jpg" alt="">
-<p><strong>ควอนตัม ที่ไม่เล็กอีกต่อไป <br> Quantum weirdness in centimeter scale</strong><br>NU Research World Café &middot; Dec 2025</p>
+<p><strong>ควอนตัม ที่ไม่เล็กอีกต่อไป <br> Quantum weirdness in centimeter scale</strong><br>Public Talk &middot; Dec 2025</p>
 </a>
 </div>
 
 <div class="talk-card">
 <a href="https://thestandard.co/the_secret_sauce/quantum-computing-power-race/">
 <img src="assets/img/quantum_power_race_thumb.jpg" alt="">
-<p><strong>ศึกชิงเจ้าแห่งควอนตัม ใครครองบัลลังก์เทคโนโลยีโลก?</strong><br>Invite Article, <em>The Standard</em> &middot; Aug 2025</p>
+<p><strong>ศึกชิงเจ้าแห่งควอนตัม ใครครองบัลลังก์เทคโนโลยีโลก?</strong><br>Commissioned Writing, <em>The Standard</em> &middot; Aug 2025</p>
 </a>
 </div>
 
@@ -142,21 +142,21 @@ Extra notes on spherical tensor operators[notes](https://www.dropbox.com/scl/fi/
 <div class="talk-card">
 <a href="https://www.youtube.com/watch?v=ZTTVYb0zp5E">
 <img src="https://img.youtube.com/vi/ZTTVYb0zp5E/hqdefault.jpg" alt="">
-<p><strong>Quantum is so damn &lsquo;spooky&rsquo;, but there is no return to classical reality</strong><br>IF Public Talk &middot; Oct 2022</p>
+<p><strong>Quantum is so damn &lsquo;spooky&rsquo;, but there is no return to classical reality</strong><br>Public Talk &middot; Oct 2022</p>
 </a>
 </div>
 
 <div class="talk-card">
 <a href="https://www.youtube.com/watch?v=gZ8zpf1QadQ">
 <img src="https://img.youtube.com/vi/gZ8zpf1QadQ/hqdefault.jpg" alt="">
-<p><strong>Dancing with Qubits: How they can change the world</strong><br>IF Public Talk &middot; Oct 2022</p>
+<p><strong>Dancing with Qubits: How they can change the world</strong><br>Public Talk &middot; Oct 2022</p>
 </a>
 </div>
 
 <div class="talk-card">
 <a href="projects/items/2017-quantum-algorithm-layperson.html">
 <img src="assets/img/posts/quantum-algorithm-layperson/koenigsberg-merian-erben_1652.jpg" alt="">
-<p><strong>ขั้นคิดคำนวณแบบควอนตัม</strong><br>บทความบล็อก &middot; Aug 2017</p>
+<p><strong>ขั้นคิดคำนวณแบบควอนตัม</strong><br>Commissioned Writing &middot; Aug 2017</p>
 </a>
 </div>
 

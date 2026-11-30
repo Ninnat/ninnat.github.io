@@ -29,7 +29,7 @@ website:
         text: Projects
       - href: new.qmd
         text: New
-      - href: writing/index.qmd
+      - href: blog/index.qmd
         text: Blog
   page-footer:
     left: "© Ninnat Dangniam"

@@ -1,7 +1,8 @@
 ---
 title: "Aaronson--Ambainis conjecture does not imply real classical speedup"
-description: ""
+description: "What the proof of the Aaronson–Ambainis conjecture does and doesn't say about quantum speedups on random oracles, and why it doesn't mean quantum computing is dead."
 date: 2026-11-30
+date-modified: 2026-11-30
 categories: [Post, Quantum, quant-ph]
 status: "draft"
 lang: en

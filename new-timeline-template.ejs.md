@@ -1,6 +1,6 @@
 <%
 /* Renders each listing item as a .timeline-entry div, matching the same
-   vertical-timeline markup/CSS used on the Blog page (writing/index.qmd).
+   vertical-timeline markup/CSS used on the Blog page (blog/index.qmd).
    item.categories[0] is treated as the "kind" label (Essay / Paper /
    Preprint / Post / etc.). item.date arrives pre-formatted per Quarto's
    default listing date format, e.g. "Oct 30, 2019" -- extract the year

@@ -2,6 +2,9 @@
 title: "Google's quantum supremacy FAQ (ภาษาไทย)"
 description: "คำอธิบายเบื้องหลังข่าว quantum supremacy ของกูเกิลปี 2019 — random circuit sampling คืออะไร, ทำไมมันถึงเป็นเป้าที่เคลื่อนที่ได้ตลอดเวลา, และข้อโต้แย้งจาก IBM เรื่อง \"10,000 ปี\""
 date: 2019-10-30
+date-modified: 2019-10-30
+aliases:
+  - /writing/2019-10-30-google-supremacy.html
 categories: [Post, Quantum, quant-ph]
 status: "finished"
 lang: th

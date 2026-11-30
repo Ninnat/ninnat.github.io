@@ -1,5 +1,7 @@
 ---
 title: "Blog"
+aliases:
+  - /writing/index.html
 listing:
   id: blog-list
   contents:

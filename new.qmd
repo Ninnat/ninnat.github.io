@@ -4,11 +4,11 @@ listing:
   id: whats-new
   contents:
     - "projects/items"
-    - "writing/*.qmd"
-    - "!writing/index.qmd"
+    - "blog/*.qmd"
+    - "!blog/index.qmd"
   type: default
   template: new-timeline-template.ejs.md
-  sort: "file-modified desc"
+  sort: "date-modified desc"
   categories: false
 ---
 

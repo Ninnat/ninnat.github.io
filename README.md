@@ -4,7 +4,7 @@
 
 - `_quarto.yml` — site config (nav, footer, theme).
 - `index.qmd` — homepage: short intro + curated (hand-picked) writing list.
-- `writing/` — all posts live here as `.qmd` files; `writing/index.qmd` is the
+- `blog/` — all posts live here as `.qmd` files; `blog/index.qmd` is the
   full auto-generated listing (newest first).
 - `about/index.qmd` — longer bio / CV / contact page.
 - `assets/css/style.css` — the visual theme (serif type, margin column,
@@ -20,7 +20,7 @@
 
 ## Writing a new post
 
-Add a new `.qmd` file under `writing/`, e.g. `writing/my-new-post.qmd`:
+Add a new `.qmd` file under `blog/`, e.g. `blog/my-new-post.qmd`:
 
 ```markdown
 ---
@@ -37,7 +37,7 @@ ordinary footnote:[^1]
   $\int_0^1 x\,dx = \tfrac12$.
 ```
 
-It will automatically appear in `/writing/index.qmd`. To also feature it
+It will automatically appear in `/blog/index.qmd`. To also feature it
 on the homepage, add a short hand-written entry to the curated list in
 `index.qmd`.
 

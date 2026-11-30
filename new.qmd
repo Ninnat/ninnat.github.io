@@ -6,9 +6,25 @@ listing:
     - "projects/items"
     - "blog/*.qmd"
     - "!blog/index.qmd"
+    # External items: no page of their own, just a link. Put the kind of
+    # item in a "[label]" at the start of the title, as in Gidney's blog.
+    - title: "[arXiv:2609.28233] Certifying fermionic Gaussian states (and a little more) with optimal precision dependence"
+      path: https://arxiv.org/abs/2609.28233
+      date: 2026-09-23
+      date-modified: 2026-09-23
+      # Blurbs are off by default; add `show-blurb: true` to show this one.
+      description: "An adaptive protocol that certifies any pure fermionic Gaussian state on d modes from O(d²/ε) copies using single-qubit measurements. The 1/ε scaling is optimal even against entangled measurements, and the sample complexity is governed by the spectral gap of a random walk from high-dimensional expander theory."
+    - title: "[The Standard] ศึกชิงเจ้าแห่งควอนตัม ใครครองบัลลังก์เทคโนโลยีโลก?"
+      path: https://thestandard.co/the_secret_sauce/quantum-computing-power-race/
+      date: 2025-08-20
+      date-modified: 2025-08-20
+    - title: "[IF Summer School 2026] Invitation to quantum computer science"
+      path: https://www.dropbox.com/scl/fi/fuodw7539effrb65dw1wk/QI4_IFSummer2026_5Jun2026.pdf
+      date: 2026-06-05
+      date-modified: 2026-06-05
   type: default
-  template: new-timeline-template.ejs.md
-  sort: "date-modified desc"
+  template: new-page-template.ejs.md
+  sort: "date desc"
   categories: false
 ---
 

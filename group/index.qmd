@@ -1,5 +1,6 @@
 ---
 title: "QIS Group"
+image: ../assets/img/banner.jpg
 ---
 
 ::: {.wide-page}

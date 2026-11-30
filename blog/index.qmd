@@ -1,5 +1,6 @@
 ---
 title: "Blog"
+image: ../assets/img/banner.jpg
 aliases:
   - /writing/index.html
 listing:

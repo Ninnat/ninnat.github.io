@@ -1,5 +1,6 @@
 ---
 title: "Selected Projects"
+image: ../assets/img/banner.jpg
 listing:
   id: selected-projects
   contents: items

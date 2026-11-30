@@ -1,5 +1,6 @@
 ---
 title: "Projects"
+image: ../assets/img/banner.jpg
 ---
 
 ::: {.wide-page}
@@ -33,7 +34,7 @@ title: "Projects"
 ::: {.topic-column}
 ## Commissioned Writing
 
-- [ศึกชิงเจ้าแห่งควอนตัมใครครองบัลลังก์เทคโนโลยีโลก?](https://thestandard.co/the_secret_sauce/quantum-computing-power-race/) [A tech article on the states of the art (as of early 2025) in quantum error correction beyond break-even]{.topic-item-note}
+- [ศึกชิงเจ้าแห่งควอนตัมใครครองบัลลังก์เทคโนโลยีโลก?](https://thestandard.co/the_secret_sauce/quantum-computing-power-race/)
 - [ขั้นคิดคำนวณแบบควอนตัม](/projects/items/2017-quantum-algorithm-layperson.html)
 :::
 

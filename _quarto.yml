@@ -6,6 +6,7 @@ project:
     - "**/*.qmd"
     - "!abandoned/*.qmd"
     - "!new-timeline-template.ejs.md"
+    - "!new-page-template.ejs.md"
 
 website:
   title: "Ninnat Dangniam"
@@ -45,6 +46,7 @@ format:
     include-after-body: assets/theme-toggle-script.html
     filters:
       - _lua/sidenotes.lua
+      - _lua/postmeta.lua
     html-math-method: mathjax
     toc: false
     anchor-sections: false

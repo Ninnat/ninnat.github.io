@@ -128,7 +128,7 @@ where the coefficients $c$ are numbers determined by the fixed unitaries $U_t$ a
 
 
 
-[^psi]: This is maybe the first time I've heard of PSI, but on the research front they have clearly been taking shots at [open problems in quantum information](https://psi.inc/research/oqp-batch-2026/).
+[^psi]: This may be the first time I've heard of PSI, but on the research front they have clearly been taking shots at [open problems in quantum information](https://psi.inc/research/oqp-batch-2026/).
 
 [^bqp]: We don't know how to prove $\mathrm{BPP} \neq \mathrm{BQP}$, since that would separate $\mathrm{P}$ from $\mathrm{PSPACE}$, which we also don't know. But with the Riemann hypothesis, $\mathrm{VP} \neq \mathrm{VNP}$, and other results now claimed proven by AI with Lean certificate, it's starting to feel like nothing is off limit!
 

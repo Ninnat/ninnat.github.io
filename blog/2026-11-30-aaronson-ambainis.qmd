@@ -58,7 +58,7 @@ You can stop here if you're happy with the tl;dr. Otherwise, read on for the tec
 
 # The "input" confusion
 
-Now that the tl;dr is out of the way, I want to  explain what I mean by "input is the oracle $f$ itself". <!--This is the vantage point that links query complexity to polynomials, known as the *polynomial method*, and is the setting AA lives in. -->
+Now with the tl;dr out of the way, I want to  explain what I mean by "input is the oracle $f$ itself". <!--This is the vantage point that links query complexity to polynomials, known as the *polynomial method*, and is the setting AA lives in. -->
 An excellent discussion of this can be found in the  textbook by [Kaye, Laflamme, and Mosca](https://global.oup.com/academic/product/an-introduction-to-quantum-computing-9780198570493) (KLM) and I follow the book here.
 In the black-box setting, the oracle is a string. Everything the algorithm can learn about the problem is contained in the string $X\in \{0,1\}^L$. Different choices of $X$ correspond to different problem instances, that is, different functions $f$. Examples:
 
@@ -79,7 +79,7 @@ Informally, the AA conjecture entails that the acceptance probability of a $T$-q
 
 # No real classical speedup
 
-Now that we're fairly sure the AA conjecture has been proven, can we use it to speed up classical algorithms for random oracles? Not that I know of. The closest statement I could find is in the [AA paper](https://arxiv.org/abs/0911.0996) itself, in which they turn the query bound into a statement about runtime only under an extra (sufficient) assumption such as $\mathrm{P}=\mathrm{P}^{\#\mathrm{P}}$, which is widely believed to be false.[^sharpP] If the assumption held up, quantum computers would offer no advantage on most instances relative to a random oracle ($\mathrm{BQP}^A\subseteq\mathrm{AvgP}^A$)---the "quantum computing is dead" world.
+Now that we're fairly sure the AA conjecture has been proven, is there any way we can use it to speed up classical algorithms for random oracles? Not that I know of. The closest statement I could find is in the [AA paper](https://arxiv.org/abs/0911.0996) itself, in which they turn the query bound into a statement about runtime only under an extra (sufficient) assumption such as $\mathrm{P}=\mathrm{P}^{\#\mathrm{P}}$, which is widely believed to be false.[^sharpP] If the assumption held up, quantum computers would offer no advantage on most instances relative to a random oracle ($\mathrm{BQP}^A\subseteq\mathrm{AvgP}^A$)---the "quantum computing is dead" world.
 
 
 
@@ -130,7 +130,7 @@ where the coefficients $c$ are numbers determined by the fixed unitaries $U_t$ a
 
 [^psi]: This may be the first time I've heard of PSI, but on the research front they have clearly been taking shots at [open problems in quantum information](https://psi.inc/research/oqp-batch-2026/).
 
-[^bqp]: We don't know how to prove $\mathrm{BPP} \neq \mathrm{BQP}$, since that would separate $\mathrm{P}$ from $\mathrm{PSPACE}$, which we also don't know. But with the Riemann hypothesis, $\mathrm{VP} \neq \mathrm{VNP}$, and other results now claimed proven by AI with Lean certificate, it's starting to feel like nothing is off limit!
+[^bqp]: We don't know how to prove $\mathrm{BPP} \neq \mathrm{BQP}$, since that would separate $\mathrm{P}$ from $\mathrm{PSPACE}$, which we don't know either. But with the Riemann hypothesis, $\mathrm{VP} \neq \mathrm{VNP}$, and other results now claimed proven by AI with Lean certificate, it's starting to feel like nothing is off limit!
 
 [^klm]: Theorem 9.4.5, p. 192 of KLM.
 

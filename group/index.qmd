@@ -57,7 +57,6 @@ The inverse spectral gap quantifies both the certification efficiency and the re
 :::
 
 With the potential of quantum information processing comes the challenge of verifying that the quantum devices indeed give the correct results. We design measurement strategies and estimators that pin down a state or a process from as few copies and as few trusted assumptions as possible, with provable guarantees on how the sample cost scales. 
-
 Our recent work certifies fermionic Gaussian states, important reference states for quantum simulations of electronic structure and many-body physics, in a highly efficient manner. 
 <!---Once you suspect a device is doing something quantum, how do you check that claim using only classical means of inference — and how efficiently? We design measurement strategies and estimators that pin down a quantum state or process using as few copies, and as few trusted assumptions, as possible, with guarantees on how the precision scales: optimal protocols for verifying that a state was prepared correctly, and estimators whose accuracy is provably as good as the physics allows, from finite-dimensional stabilizer states to the continuous-variable world of fermionic Gaussian states.--->
 

@@ -38,7 +38,7 @@ Naresuan University, Thailand
 
 ::: {.profile-main}
 
-I'm a theoretical physicist working in quantum information science, currently an Assistant Professor at IF, Naresuan University. For research, publications and group members, see the [QIS Group](group/index.qmd) page. Below are teaching materials and Thai outreach content for general readers.
+I'm a theoretical physicist working in quantum information science, currently an Assistant Professor at IF, Naresuan University. For research, publications and group members, see the [QIS Group](group/index.qmd) page. Below are selected teaching materials and Thai outreach content for general readers.
 
 ## Teaching & Resources
 
@@ -98,6 +98,7 @@ Extra notes on spherical tensor operators[notes](https://www.dropbox.com/scl/fi/
 :::
 :::
 
+<!---
 ::: {.course-entry}
 **Statistical Mechanics** (2022, 1st half · co-taught) — [github](https://github.com/Ninnat/M897513-stat-mech-2-2565){.tag-inline}
 
@@ -107,6 +108,7 @@ Extra notes on spherical tensor operators[notes](https://www.dropbox.com/scl/fi/
 **Classical Electrodynamics** (2021, 1st half · co-taught) — [notes](https://www.dropbox.com/scl/fi/gwyblj313ehu3nxii68gn/Classical-Electrodynamics-2_2021.pdf?rlkey=an0xgjisq30a8x3ixrlgv6xjf&dl=0){.tag-inline}
 
 :::
+--->
 
 :::
 

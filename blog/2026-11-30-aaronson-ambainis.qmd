@@ -130,7 +130,7 @@ where the coefficients $c$ are numbers determined by the fixed unitaries $U_t$ a
 
 [^psi]: This may be the first time I've heard of PSI, but on the research front they have clearly been taking shots at [open problems in quantum information](https://psi.inc/research/oqp-batch-2026/).
 
-[^bqp]: We don't know how to prove $\mathrm{BPP} \neq \mathrm{BQP}$, since that would separate $\mathrm{P}$ from $\mathrm{PSPACE}$, which we don't know either. But with the Riemann hypothesis, $\mathrm{VP} \neq \mathrm{VNP}$, and other results now claimed proven by AI with Lean certificate, it's starting to feel like nothing is off limit!
+[^bqp]: We don't know how to prove $\mathrm{BPP} \neq \mathrm{BQP}$, since that would separate $\mathrm{P}$ from $\mathrm{PSPACE}$, which we don't know either. But with the [Riemann hypothesis](https://github.com/lsernau/grh-lean/blob/main/README.md), [$\mathrm{VP} \neq \mathrm{VNP}$](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md), and other monumental results now claimed proven by AI with Lean certificate, it's starting to feel like nothing is off limit!
 
 [^klm]: Theorem 9.4.5, p. 192 of KLM.
 

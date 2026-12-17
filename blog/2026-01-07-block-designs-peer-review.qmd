@@ -9,7 +9,7 @@ status: "finished"
 lang: th
 ---
 
-*[This blog post was initially published on Facebook and converted using AI]*
+*[This blog post was initially published on [Facebook](https://www.facebook.com/schrodingercapy/posts/pfbid0tTqBAqyHXcu4RK82LPSVnLjF8kg1rqmLKLTKmn6Rn9QPTxJJsBRJoEbevr45Vwj2l) and converted using AI]*
 
 ::: {.post-figure}
 ![](../assets/img/posts/block-design-peer-review/cover.png){fig-alt="Schrödinger's Capy: การจัดกลุ่มนักเรียนด้วย Combinatorial Designs, 07 January 2026 (ภาพกะปิบารา 40 ตัวในสระน้ำ กับอาจารย์บนก้อนหิน)"}
